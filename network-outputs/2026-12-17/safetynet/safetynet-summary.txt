@@ -1,0 +1,11 @@
+SafetyNet Access (SNAP) scan Dec 17 2026: 16 hotels, 1218 devices, 64 down.
+  MCIAL: 2 access points down (Floor 1 Bar, Room 319); Switch MCIALSW01-01-MDF down since Dec 16 2026
+  JAXJS: Switch JAXJS-SW01-01-MDF down since Sep 25 2026; AP monitoring not reporting (all 53 APs show unknown in SNAP)
+  ELPFA: AP monitoring not reporting (all 52 APs show unknown in SNAP)
+  LKMHS: 1 access point down (Room 221)
+  DENDS: 46 access points down (Floor 1 BRICKED, Floor 1 WALKWAY, Floor 1 POOL, Floor 1 MDF, Floor 1 FD, Floor 1 FIREPLACE, Floor 1 BREAKFAST, Floor 1 LARKSPUR, Floor 1 COLUMBINE, Floor 1 FITNESS, Room 120, Room 112, Floor 1 BOH, Room 108, Floor 1 HOUSE, Floor 1 LAUNDRY, Room 203, Room 209, Room 213, Floor 2 ELEVATOR, Room 223, Room 229, Room 303, Room 309, Room 313, Floor 3 ELEVATOR, Room 323, Room 329, Room 403, Room 409, Room 413, Floor 4 ELEVATOR, Room 425, Room 429, Room 503, Room 509, Room 513, Floor 5 ELEVATOR, Room 525, Room 529, Room 603, Room 609, Room 613, Floor 6 ELEVATOR, Room 623, Room 629); Gateway DENDS-GW01-01-MDF down since Dec 17 2026; Wireless Controller DENDS-WC01-01-MDF down since Dec 17 2026; Switch DENDS-SW01-01-MDF down since Dec 17 2026; Switch DENDS-SW02-01-MDF down since Dec 17 2026; Switch DENDS-SW03-01-MDF down since Dec 17 2026; Switch DENDS-SW04-05-IDF down since Dec 17 2026
+  DCASO: no devices listed in SNAP (monitoring not set up)
+  AUSRN: 4 access points down (Room 405, Room 424, Room 512, POOL)
+  HARRI: PDU HARRI-WPS01-01-MDF down since Nov 13 2026; AP monitoring not reporting (all 52 APs show unknown in SNAP)
+  SATTW: AP monitoring not reporting (all 52 APs show unknown in SNAP)
+  AUSTS: 2 access points down (Room 206, Room 331)
